@@ -1,0 +1,6 @@
+pandas>=3.0
+openpyxl==3.1.2
+requests==2.32.3
+streamlit>=1.40
+ollama==0.2.1
+python-dotenv==1.0.1

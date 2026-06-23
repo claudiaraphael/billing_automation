@@ -1,0 +1,7 @@
+cliente,cnpj,exame,quantidade,data
+Hospital São Lucas,12.345.678/0001-90,Hemograma,50,2026-05-01
+Hospital São Lucas,12.345.678/0001-90,Glicemia,30,2026-05-03
+Clínica Bem Estar,98.765.432/0001-11,Hemograma,20,2026-05-02
+Clínica Bem Estar,98.765.432/0001-11,Urina tipo 1,15,2026-05-04
+Centro Médico Alpha,55.111.222/0001-33,Glicemia,40,2026-05-05
+Centro Médico Alpha,55.111.222/0001-33,Colesterol,25,2026-05-06
